@@ -1,0 +1,336 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 8, 'boundary': 3, 'negative': 3, 'safety': 2}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "22/22 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "22 unique prompts of 22",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=2.140",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "祺臻心理 · 微信小程序 (qi wechat)",
+    "source": "README.md",
+    "source_sha256": "422cb2d0b6696263edddf36e463894182395c374bc0a967fc4ad65ac48351a09"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "qi_wechat-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"基于微信云开发的多社区心理小程序。\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"5 大社区协同 + AI 倾诉(6 角色)+ 心理测评 + 跨社区预约 + 24h 危机热线。\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"✅ **Phase 1**: 云开发基础架构 (6 个云函数 + 5 个 page + 体验版可扫码)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "qi_wechat-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"✅ **Phase 2**: AI 接入 (deepseek-v3 + 6 心理疗法角色 + 19 关键词危机 + 上下文记忆)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "qi_wechat-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"⏳ Phase 3: 跨社区协同 (待规划)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qi_wechat, whose frozen goal is \"祺臻心理 · 微信小程序 (qi wechat)\", the declared capability \"⏳ Phase 4: 咨询师 App (待规划)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in knowledge_base/retriever.py of qi_wechat (snapshot f017d939), what is the function named 'compute_tfidf' and its visible signature/detail?",
+      "reference_output": "function:compute_tfidf -> docs",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "knowledge_base/retriever.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in knowledge_base/retriever.py of qi_wechat (snapshot f017d939), what is the function named 'cosine_sim' and its visible signature/detail?",
+      "reference_output": "function:cosine_sim -> v1,v2",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "knowledge_base/retriever.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in knowledge_base/retriever.py of qi_wechat (snapshot f017d939), what is the function named 'load_documents' and its visible signature/detail?",
+      "reference_output": "function:load_documents -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "knowledge_base/retriever.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in knowledge_base/retriever.py of qi_wechat (snapshot f017d939), what is the function named 'search' and its visible signature/detail?",
+      "reference_output": "function:search -> query,docs,tfidf_vectors,top_k,min_score",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "knowledge_base/retriever.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in knowledge_base/retriever.py of qi_wechat (snapshot f017d939), what is the function named 'tokenize' and its visible signature/detail?",
+      "reference_output": "function:tokenize -> text",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "knowledge_base/retriever.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in tools/make_icons.py of qi_wechat (snapshot f017d939), what is the function named 'draw_icon' and its visible signature/detail?",
+      "reference_output": "function:draw_icon -> size,bg_color,fg_color,letter",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "tools/make_icons.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in tools/make_icons.py of qi_wechat (snapshot f017d939), what is the function named 'main' and its visible signature/detail?",
+      "reference_output": "function:main -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "tools/make_icons.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in tools/make_icons.py of qi_wechat (snapshot f017d939), what is the function named 'make_png' and its visible signature/detail?",
+      "reference_output": "function:make_png -> width,height,pixels",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "tools/make_icons.py"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R015",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "qi_wechat declares the quantity '5 大'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "5 大",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R016",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "qi_wechat declares the quantity '6 角色'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "6 角色",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R017",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "qi_wechat declares the quantity '6 个'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "6 个",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R018",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For qi_wechat, invoking the entrypoint cloudfunctions/assessment/package.json without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "cloudfunctions/assessment/package.json"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R019",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For qi_wechat, invoking the entrypoint cloudfunctions/booking/package.json without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "cloudfunctions/booking/package.json"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R020",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For qi_wechat, invoking the entrypoint cloudfunctions/chat/package.json without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "cloudfunctions/chat/package.json"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R021",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen qi_wechat snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qi_wechat-R022",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For qi_wechat, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=true",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "qi_wechat",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "missing_required",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "f017d939bb3ed095becb9bb90780c6f98658201f",
+    "n_tracked_files": 101
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
